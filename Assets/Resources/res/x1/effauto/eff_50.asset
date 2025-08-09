@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: eff_50
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 243
+    height: 94
+  m_Offset: {x: -121.5, y: 47}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Extrude: 1
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 56894a49280f97441b850443464b6d42, type: 3}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 1.27, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.06, y: -0.08, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.17, y: -0.09, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -0.05, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.43, y: -0.32, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.36, y: -0.89, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.43, y: -0.57, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.05, y: -0.14, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.96, y: -0.94, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.1, y: -0.94, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -0.2, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -0.81, z: 0}
+    indices: 0c000b000a0002000a000b0009000a000200000009000200080009000000060009000800050006000800070006000500040003000100000001000300020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 243
+      height: 94
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 100, y: 0, z: 100, w: 94}

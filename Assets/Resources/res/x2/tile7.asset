@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: tile7
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 16.786884
+    height: 1024
+  m_Offset: {x: -8.393442, y: 512}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 34.972675
+  m_Extrude: 1
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 8f7c9e8b901c57d4ab05bf2aae88ba1b, type: 3}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 0, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.48000002, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -29.280003, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.48000002, y: -29.280003, z: 0}
+    indices: 000001000200020001000300
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 16.786884
+      height: 1024
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 34.972675, y: 0, z: 34.972675, w: 1024}

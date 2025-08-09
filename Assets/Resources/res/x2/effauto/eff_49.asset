@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: eff_49
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 108
+    height: 120
+  m_Offset: {x: -54, y: 60}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Extrude: 1
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: cb79492747b363e43a9854614177599b, type: 3}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 0.58, y: -0.22, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.6, y: -0.32, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.6, y: -0.18, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.58, y: -0.3, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.62, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.57, y: -0.17, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.56, y: -0.01, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.94, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.08, y: -0.59, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.08, y: -0.08, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.64, y: -1.2, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.6, y: -0.34, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.48, y: -0.1, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.34, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.23, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.02, y: -1.2, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -0.23, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -1.09, z: 0}
+    indices: 110010000f000e000f0010000a000f000e000d000a000e000c000a000d0003000a000c000b000a00030001000a000b0002000a00010004000a00020007000a00040008000a000700090008000700060004000500020005000400030000000100020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 108
+      height: 120
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 100, y: 0, z: 100, w: 120}

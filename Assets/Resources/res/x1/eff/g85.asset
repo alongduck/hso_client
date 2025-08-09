@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: g85
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 19
+    height: 45
+  m_Offset: {x: -9.5, y: 22.5}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Extrude: 1
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 57c0e060d5ea20f47995c2746c0e1fdb, type: 3}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 0, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.19, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -0.45, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.19, y: -0.45, z: 0}
+    indices: 000001000200020001000300
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 19
+      height: 45
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 100, y: 0, z: 100, w: 45}

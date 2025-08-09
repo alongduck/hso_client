@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: m_06
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 208
+    height: 256
+  m_Offset: {x: -104, y: 128}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Extrude: 1
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 96de8ff658ef6c34f96dd2f00651ec84, type: 3}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 1.86, y: -0.06, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.84, y: -0.04, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.86, y: -0.34, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.07, y: -0.5, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.08, y: -2.56, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.08, y: -0.51, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.06, y: -0.46, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.04, y: -0.43, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.03, y: -0.4, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.99, y: -0.37, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.97, y: -0.37, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.96, y: -0.36, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.92, y: -0.36, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.89, y: -0.34, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.83, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -2.56, z: 0}
+    indices: 10000f000400020004000f000e0002000f00010002000e000d00040002000c0004000d000b0004000c000a0004000b00090004000a00080004000900070004000800060004000700030004000600050004000300020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 208
+      height: 256
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 100, y: 0, z: 100, w: 256}

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: logoeip
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 288
+    height: 208
+  m_Offset: {x: -144, y: 104}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Extrude: 1
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: c6eed91ca44547c4c847c2c3c7f53256, type: 3}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 1.67, y: -0.16, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.62, y: -0.36, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.67, y: -0.29, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.61, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.61, y: -0.37, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.61, y: -0.43, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.61, y: -0.45, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.03, y: -2.08, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.29, y: 0, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -0.41, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0, y: -1.68, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.87, y: -0.43, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.88, y: -0.9, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.88, y: -0.44, z: 0}
+    - serializedVersion: 2
+      pos: {x: 2.58, y: -1.54, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.91, y: -2.01, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.7, y: -2.08, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.65, y: -0.38, z: 0}
+    indices: 0700060010000500100006001100100005000b00100011000f0010000b000e000f000b000c000e000b000d000c000b000a0009000700080007000900030007000800060007000300050006000300040005000300010004000300000001000300020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 288
+      height: 208
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 100, y: 0, z: 100, w: 208}
